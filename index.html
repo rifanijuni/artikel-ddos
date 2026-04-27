@@ -14,22 +14,30 @@
 
   <div class="fixed top-16 left-0 h-[2px] bg-crimson z-[99] transition-all duration-100 ease-linear w-0" id="progress"></div>
 
-  <header id="site-header" class="fixed top-0 left-0 right-0 z-[100] flex items-center justify-between px-6 lg:px-12 h-16 bg-paper/90 backdrop-blur-md border-b border-ink/10 transition-shadow duration-300">
-    <a href="#" class="font-mono font-bold text-xl tracking-[0.15em] text-ink no-underline">Network<span class="text-crimson">.</span></a>
-    <nav class="hidden md:flex gap-10">
-      <a href="#main" class="font-sans text-[0.78rem] font-medium tracking-[0.12em] uppercase text-ink opacity-70 hover:opacity-100 transition-opacity duration-200">Article</a>
-      <a href="#aboutUs" class="font-sans text-[0.78rem] font-medium tracking-[0.12em] uppercase text-ink opacity-70 hover:opacity-100 transition-opacity duration-200">About Us</a>
-    </nav>
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-[100] bg-paper/90 backdrop-blur-md border-b border-ink/10 h-16 px-6 lg:px-12">
+    <div class="flex items-center justify-between h-full">
+      <a href="#" class="font-mono font-bold text-xl tracking-[0.15em] text-ink">Network<span class="text-crimson">.</span></a>
+      <label for="menu-toggle" class="cursor-pointer md:hidden block">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </label>
+      <input type="checkbox" id="menu-toggle" class="hidden peer" />
+      <nav class="hidden peer-checked:flex md:flex absolute md:static top-16 left-0 w-full md:w-auto bg-paper md:bg-transparent flex-col md:flex-row items-center gap-6 md:gap-10 py-8 md:py-0 border-b md:border-none border-ink/10 transition-all">
+        <a href="#main" class="font-sans text-[0.78rem] font-medium tracking-[0.12em] uppercase text-ink opacity-70 hover:opacity-100">Article</a>
+        <a href="#aboutUs" class="font-sans text-[0.78rem] font-medium tracking-[0.12em] uppercase text-ink opacity-70 hover:opacity-100">About Us</a>
+      </nav>
+    </div>
   </header>
 
-<section class="relative h-screen min-h-[700px] overflow-hidden flex items-end" id="main">
-    <img class="absolute inset-0 w-full h-full object-cover brightness-[0.55] contrast-[1.08]" src="img/hero_section.jpg" alt="Hero Image" />
+  <section class="relative h-screen lg:h-screen lg:min-h-[700px] md:h-[500px] overflow-hidden flex items-center" id="main">
+    <img class="absolute inset-0 w-full h-full md:w-full md:h-full object-cover brightness-[0.55] contrast-[1.08]" src="img/hero_section.jpg" alt="Hero Image" />
     <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent"></div>
     <div class="relative z-10 p-8 lg:p-24 max-w-[880px]">
       <div class="font-mono text-[0.72rem] tracking-[0.2em] uppercase text-crimson flex items-center gap-3 mb-5 before:content-[''] before:block before:w-10 before:h-px before:bg-crimson">
         Jaringan Komputer
       </div>
-      <h1 class="font-serif text-[clamp(2.8rem,5vw,3.7rem)] font-black leading-[1.05] text-white mb-6 tracking-tight">
+      <h1 class="font-serif text-2xl md:text-4xl lg:text-5xl font-black leading-[1.05] text-white mb-6 tracking-tight">
         <span class="text-gold">Pusat Botnet Global:</span><br />
         Mengapa Indonesia Menjadi Sumber Serangan DDoS Terbesar dalam Beberapa Tahun Terakhir
       </h1>
