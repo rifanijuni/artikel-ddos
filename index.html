@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artikel Kelompok 8</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+
+<body class="bg-paper text-ink overflow-x-hidden font-sans scroll-smooth">
+
+  <div class="fixed top-16 left-0 h-[2px] bg-crimson z-[99] transition-all duration-100 ease-linear w-0" id="progress"></div>
+
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-[100] flex items-center justify-between px-6 lg:px-12 h-16 bg-paper/90 backdrop-blur-md border-b border-ink/10 transition-shadow duration-300">
+    <a href="#" class="font-mono font-bold text-xl tracking-[0.15em] text-ink no-underline">Network<span class="text-crimson">.</span></a>
+    <nav class="hidden md:flex gap-10">
+      <a href="#main" class="font-sans text-[0.78rem] font-medium tracking-[0.12em] uppercase text-ink opacity-70 hover:opacity-100 transition-opacity duration-200">Article</a>
+      <a href="#aboutUs" class="font-sans text-[0.78rem] font-medium tracking-[0.12em] uppercase text-ink opacity-70 hover:opacity-100 transition-opacity duration-200">About Us</a>
+    </nav>
+  </header>
+
+<section class="relative h-screen min-h-[700px] overflow-hidden flex items-end" id="main">
+    <img class="absolute inset-0 w-full h-full object-cover brightness-[0.55] contrast-[1.08]" src="img/hero_section.jpg" alt="Hero Image" />
+    <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent"></div>
+    <div class="relative z-10 p-8 lg:p-24 max-w-[880px]">
+      <div class="font-mono text-[0.72rem] tracking-[0.2em] uppercase text-crimson flex items-center gap-3 mb-5 before:content-[''] before:block before:w-10 before:h-px before:bg-crimson">
+        Jaringan Komputer
+      </div>
+      <h1 class="font-serif text-[clamp(2.8rem,5vw,3.7rem)] font-black leading-[1.05] text-white mb-6 tracking-tight">
+        <span class="text-gold">Pusat Botnet Global:</span><br />
+        Mengapa Indonesia Menjadi Sumber Serangan DDoS Terbesar dalam Beberapa Tahun Terakhir
+      </h1>
+      <div class="flex flex-wrap items-center gap-6 text-white/60 text-[0.82rem]">
+        <span>Kelompok 8</span>
+        <span class="w-[3px] h-[3px] rounded-full bg-white/40"></span>
+        <span>25 April 2026</span>
+      </div>
+    </div>
+    <div class="absolute right-20 bottom-14 z-10 hidden lg:flex flex-col items-center gap-2 text-white/50 font-mono text-[0.65rem] tracking-[0.15em] uppercase [writing-mode:vertical-rl] before:content-[''] before:block before:w-px before:h-16 before:bg-white/40">
+        Scroll
+    </div>
+  </section>
+
+  <div class="max-w-[1380px] mx-auto px-6 lg:px-20">
+    <div class="py-16 lg:py-20">
+
+      <article class="reveal opacity-0 translate-y-7 transition-all duration-700 ease-out">
+        <p class="first-letter:font-serif first-letter:text-[4.5rem] first-letter:font-black first-letter:float-left first-letter:leading-[0.82] first-letter:mr-2 first-letter:mt-1 first-letter:text-crimson text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Ketersediaan infrastruktur jaringan yang stabil dan andal merupakan fondasi krusial bagi operasional institusi modern di era digital. Sebagai contoh nyata, portal akademik terpusat dan layanan sistem informasi milik <a href="https://www.upnyk.ac.id" target="_blank" rel="noopener noreferrer" class="underline">Universitas Pembangunan Nasional "Veteran" Yogyakarta</a> sangat membutuhkan ekosistem internet nasional yang bersih dari anomali trafik agar proses belajar mengajar, registrasi mahasiswa, hingga akses <i>database</i> dapat berjalan lancar tanpa interupsi. Namun, ketika kita berbicara mengenai stabilitas ekosistem internet dari perspektif global, terdapat sebuah paradoks yang sangat mengkhawatirkan terkait kondisi ruang siber nasional kita.
+        </p>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Laporan tahunan dari berbagai lembaga pemantau ancaman intelijen siber (<i>cyber threat intelligence</i>) dan penyedia infrastruktur <i>cloud</i> global secara konsisten menyoroti sebuah fakta yang ironis: Indonesia tidak hanya berstatus sebagai target, tetapi justru lebih sering tercatat sebagai sumber penyumbang trafik serangan <i>Distributed Denial of Service</i> (DDoS) terbesar. Selama rentang beberapa tahun terakhir hingga tahun 2026 ini, rentang alamat IP publik (<i>Public IP address</i>) yang dialokasikan untuk wilayah Indonesia hampir selalu bertengger di jajaran <i>Top 10</i> negara sumber serangan global. Lalu lintas data destruktif berskala jutaan paket per detik ini membanjir dari Nusantara untuk melumpuhkan berbagai <i>server</i> di belahan dunia lain. Pertanyaan teknisnya adalah: bagaimana hal ini bisa terjadi?
+        </p>
+        
+        <h2 class="font-serif text-3xl font-extrabold leading-tight mt-12 mb-5 text-ink">
+          Membedah Mekanisme DDoS Berdasarkan OSI Layer
+        </h2>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Sebelum kita menganalisis mengapa Indonesia menjadi sumber dari serangan tersebut, kita harus terlebih dahulu memahami anatomi teknis dari DDoS itu sendiri.
+        </p>
+
+        <div class="my-12 relative -mx-6 lg:mx-0">
+          <div class="object-cover flex items-center justify-center font-mono text-xs tracking-widest text-ink/40"><img src="img/mekanisme_ddos.png" alt="Mekanisme DDoS Berdasarkan OSI Layer" class="w-[800px]"></div>
+          <p class="font-mono text-[0.7rem] text-ash pt-3 tracking-wide border-t border-ink/10 mt-2 text-center">Mekanisme DDoS Berdasarkan OSI Layer</p>
+        </div>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Dalam arsitektur jaringan komputer, komunikasi data beroperasi melalui serangkaian lapisan protokol yang dikenal sebagai Model Referensi OSI (<i>Open Systems Interconnection</i>). Serangan DDoS membanjiri target secara acak; para peretas secara spesifik merancang vektor serangan mereka untuk mengeksploitasi titik lemah pada lapisan OSI tertentu, guna menghasilkan dampak kerusakan yang maksimal pada infrastruktur target.
+        </p>
+
+        <div class="my-12 relative -mx-6 lg:mx-0">
+          <div class="h-full w-auto object-cover flex items-center justify-center font-mono text-xs tracking-widest text-ink/40"><img src="img/osi_model.png" alt="Diagram Open System Interconnection (OSI) Model" class="bg-white"></div>
+          <p class="font-mono text-[0.7rem] text-ash pt-3 tracking-wide border-t border-ink/10 mt-2 text-center">Diagram Open System Interconnection (OSI) Model</p>
+        </div>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Pada tingkat dasar perutean paket, terdapat eksploitasi di <b>Layer 3 (Network Layer)</b>. Lapisan ini secara fundamental bertanggung jawab atas pengalamatan IP logis dan penentuan rute lalu lintas antar jaringan. Vektor serangan klasik yang sering digunakan pada layer ini adalah <i>ICMP Flood</i> (atau <i>Ping Flood</i>). Dalam skenario serangan ini, botnet membanjiri alamat IP target dengan paket <i>ICMP Echo Request</i> berukuran besar secara terus-menerus. Sesuai dengan standar protokol jaringan, infrastruktur target diwajibkan untuk memproses dan merespons setiap permintaan tersebut dengan <i>ICMP Echo Reply</i>. Ketika volume paket yang masuk mencapai jutaan per detik, kapasitas pipa transmisi (<i>bandwidth</i>) dari <i>Internet Service Provider</i> (ISP) akan sepenuhnya tersumbat (<i>bottleneck</i>), membuat paket data dari pengguna sah terbuang begitu saja (<i>packet loss</i>).
+        </p>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Naik satu tingkat, kerentanan yang lebih fatal sering terjadi di <b>Layer 4 (Transport Layer)</b>. Lapisan ini menangani manajemen koneksi ujung-ke-ujung (<i>end-to-end communication</i>). Serangan yang paling mematikan dan lazim ditemui adalah <i>TCP SYN Flood</i>. Teknik ini mengeksploitasi mekanisme pembuatan sesi <i>three-way handshake</i> pada protokol TCP. Mesin penyerang akan secara masif mengirimkan paket inisiasi koneksi (SYN) dengan alamat IP asal yang dipalsukan (<i>spoofed IP</i>). Router atau server target akan membalas dengan paket SYN-ACK dan mengalokasikan ruang memorinya untuk menunggu balasan akhir (ACK). Karena IP tersebut palsu, balasan akhir tidak akan pernah tiba. Hal ini menyebabkan tabel status koneksi (<i>state table</i>) pada perangkat jaringan penuh oleh sesi "setengah terbuka" (<i>half-open connections</i>), hingga akhirnya memori terkuras habis dan perangkat menolak melayani koneksi baru.
+        </p>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Masih di Layer 4, terdapat pula serangan <i>UDP Flood</i>. Berbeda dengan TCP, protokol UDP bersifat <i>connectionless</i> atau tidak memerlukan verifikasi sesi awal. Peretas memanfaatkan sifat ini dengan menembakkan aliran datagram UDP secara acak ke berbagai <i>port</i> pada <i>server</i> target. Karena tidak ada sesi yang divalidasi, server harus terus-menerus mengecek apakah ada aplikasi yang berjalan di <i>port</i> tersebut. Jika tidak, server dipaksa merespons dengan pesan <i>ICMP Destination Unreachable</i>, yang pada akhirnya menghabiskan sumber daya komputasinya sendiri.
+        </p>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Terakhir, bentuk serangan paling canggih saat ini beroperasi di <b>Layer 7 (Application Layer)</b>. Alih-alih menghantam <i>bandwidth</i> fisik atau router, <i>HTTP/HTTPS Flood</i> menargetkan lapis aplikasi tertinggi, seperti <i>web server</i> atau antarmuka <i>database</i>. Serangan Layer 7 sangat berbahaya karena lalu lintas datanya terlihat seperti lalu lintas pengguna manusia yang sah. Botnet diarahkan untuk mengirimkan ribuan permintaan <i>HTTP GET</i> atau <i>POST</i> secara bersamaan (lonjakan <i>Requests Per Second</i> / RPS ekstrem) ke halaman <i>web</i> yang membutuhkan pemrosesan komputasi berat. Efeknya, utilitas CPU dan RAM pada <i>server</i> melonjak hingga 100%, menyebabkan layanan mengalami perlambatan drastis, gagal merespons, atau <i>crash</i> secara total.
+        </p>
+
+        <h2 class="font-serif text-3xl font-extrabold leading-tight mt-12 mb-5 text-ink">
+          Mengapa Indonesia Menjadi Sumber Serangan?
+        </h2>
+
+        <div class="my-12 relative -mx-6 lg:mx-0">
+          <div class="object-cover flex items-center justify-center font-mono text-xs tracking-widest text-ink/40"><img src="img/top_indo.png" alt="Rangking sumber DDoS terbesar di dunia pada tahun 2025" class="w-[800px]"></div>
+          <p class="font-mono text-[0.7rem] text-ash pt-3 tracking-wide border-t border-ink/10 mt-2 text-center">Rangking sumber DDoS terbesar di dunia pada tahun 2025</p>
+        </div>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Jika kita melihat rangking sumber DDoS terbesar di dunia pada tahun 2025 kemarin, Indonesia memasuki peringkat pertama. Indonesia menjadi sumber DDoS terbesar ini berbanding lurus dengan masifnya penetrasi internet pita lebar (<i>broadband</i>) ke kawasan perumahan.
+        </p>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Program perluasan infrastruktur kabel fiber optik (<i>Fiber to the Home</i> / FTTH) oleh berbagai ISP di Indonesia secara drastis telah mengubah jutaan rumah menjadi <i>node</i> aktif di peta internet global, masing-masing dibekali dengan koneksi berkecepatan tinggi yang stabil. Sayangnya, lompatan infrastruktur fisik ini menyisakan celah yang sangat fatal: ia tidak diimbangi dengan literasi keamanan siber yang memadai di tingkat pengguna akhir (<i>end-user</i>). Masyarakat umum kini menikmati akses internet yang kencang, namun mayoritas absolut tidak memiliki pemahaman dasar tentang cara kerja jaringan lokal (<i>Local Area Network</i> / LAN), pentingnya konfigurasi <i>firewall</i> di dalam router, atau sesederhana keharusan untuk mengubah kata sandi bawaan pabrik dari perangkat pintar mereka.
+        </p>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Ketimpangan antara kualitas koneksi internet yang sangat baik dengan postur keamanan perangkat yang sangat rendah inilah yang menciptakan "ladang ranjau" kerentanan. Sebuah miskonsepsi umum yang perlu diluruskan adalah asumsi bahwa besarnya trafik DDoS dari Indonesia berarti terdapat jutaan peretas lokal yang secara aktif "mengetik kode" untuk menyerang infrastruktur luar negeri. Realitas teknisnya sama sekali tidak demikian.
+        </p>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Trafik destruktif yang masif tersebut murni dihasilkan oleh jutaan perangkat elektronik tanpa pengawasan di rumah-rumah warga. Perangkat-perangkat ini telah disusupi <i>malware</i> secara otomatis dan diam-diam, mengubah status mereka menjadi "pasukan zombie". Ratusan ribu perangkat yang terinfeksi ini secara kolektif membentuk sebuah jaringan botnet raksasa di dalam batas wilayah Indonesia. Namun ironisnya, denyut nadi aktivitas mereka sepenuhnya dikendalikan dari jarak jauh melalui perintah otomatis yang dikirim dari <i>server Command and Control</i> (C2) milik sindikat penjahat siber yang mayoritas justru beroperasi dari luar negeri.
+        </p>
+
+        <h2 class="font-serif text-3xl font-extrabold leading-tight mt-12 mb-5 text-ink">
+          Titik Lemah Perangkat Lokal: Router dan Perangkat <i>Headless</i>
+        </h2>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Lalu, perangkat keras seperti apa di tingkat konsumen yang paling rentan dibajak menjadi bagian dari botnet raksasa tersebut? Di garis depan perimeter jaringan, ancaman sering bermula dari <i>router</i> bawaan pabrik (CPE) yang didistribusikan oleh penyedia layanan internet kepada pelanggannya. Banyak dari antarmuka perangkat ini yang secara tidak sadar dibiarkan menggunakan kredensial bawaan (<i>default credentials</i> seperti <i>admin:admin</i>) dan celakanya memiliki fitur <i>Remote Management</i> yang terbuka lebar di sisi WAN (<i>Wide Area Network</i>). Selain router, perangkat <i>Internet of Things</i> (IoT) berbiaya rendah seperti kamera pengawas (CCTV) yang tidak memiliki standar enkripsi koneksi juga menjadi celah masuk yang masif.
+        </p>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Lebih dari itu, terdapat sebuah tren teknis unik di Indonesia dalam beberapa tahun terakhir yang secara tidak langsung turut menyumbang eskalasi kerentanan ini: menjamurnya antusiasme untuk membangun <i>homelab</i> atau <i>server</i> lokal hemat energi. Banyak pengguna yang memanfaatkan ulang (<i>repurposing</i>) perangkat bekas—seperti <i>Set-Top Box</i> (STB) berarsitektur ARM, <i>thin client</i>, atau <i>micPC</i>—yang kemudian diinstal dengan sistem operasi berbasis Linux (misalnya, Armbian). Perangkat ini umumnya dioperasikan sebagai server <i>headless</i> (tanpa monitor) yang menyala terus-menerus 24 jam sehari.
+        </p>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Bencana keamanan siber (<i>cybersecurity</i>) muncul ketika pengguna berupaya mengekspos perangkat <i>homelab</i> tersebut ke ranah internet publik. Demi kemudahan manajemen jarak jauh, pengguna awam sering mengaktifkan <i>port forwarding</i> pada <i>router</i> mereka, membuka akses <i>Secure Shell</i> (SSH) di <i>Port</i> 22 atau Telnet di <i>Port</i> 23 agar mengarah langsung ke perangkat lokal mereka. Tindakan ini sangat fatal bila tidak dibarengi dengan konfigurasi aturan <i>firewall</i> lokal (seperti <i>iptables</i>) yang ketat atau modifikasi akses <i>root</i>. Akibatnya, <i>script auto-scanner</i> dari varian <i>malware</i> sejenis Mirai akan dengan mudah mendeteksi <i>port</i> yang terbuka tersebut di internet. Melalui serangan <i>brute-force</i> ringan, <i>malware</i> akan meretas masuk, mengambil alih hak akses penuh sistem Linux, dan menanamkan <i>payload</i> tersembunyi yang menyulap STB rumahan tersebut menjadi mesin penyumbang trafik DDoS global.
+        </p>
+
+        <h2 class="font-serif text-3xl font-extrabold leading-tight mt-12 mb-5 text-ink">
+          Kesimpulan dan Langkah Mitigasi
+        </h2>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Berdasarkan rekam jejak beberapa tahun terakhir, fenomena Indonesia sebagai sumber serangan DDoS global bukanlah indikasi tingginya jumlah peretas lokal yang aktif, melainkan cerminan nyata dari rapuhnya postur keamanan di tingkat konsumen (<i>edge network</i>). Eksploitasi botnet secara masif terhadap perangkat rumahan—mulai dari <i>router</i> ISP bawaan pabrik hingga <i>homelab</i> yang dijalankan pada <i>Set-Top Box</i> modifikasi—menjadi amunisi utama yang mampu melumpuhkan layanan vital pada berbagai lapisan OSI, mulai dari <i>Network, Transport,</i> hingga <i>Application Layer</i>.
+        </p>
+
+        <p class="text-md leading-[1.85] text-[#2a2a2a] mb-6">
+          Untuk memutus rantai serangan ini secara efektif, beban mitigasi tidak bisa lagi hanya diserahkan pada institusi sasaran atau penyedia jaringan <i>backbone</i>. Pengamanan mutlak harus dimulai dari titik koneksi paling ujung. Pengguna jaringan perumahan wajib menerapkan prinsip dasar keamanan siber: segera mengubah kata sandi bawaan pabrik, menutup akses <i>port</i> manajemen jarak jauh (seperti SSH dan Telnet) dari internet publik, dan secara rutin memperbarui <i>firmware</i>. Jika seorang administrator lokal perlu mengekspos server ke luar jaringan, penggunaan metode <i>tunneling</i> terenkripsi yang modern jauh lebih aman dibandingkan mengandalkan <i>port forwarding</i> konvensional. Pada akhirnya, ekosistem digital nasional dan global yang tangguh hanya dapat terwujud jika setiap <i>node</i> yang terhubung ke internet memiliki kesadaran dasar akan keamanan jaringan.
+        </p>
+
+        <div class="bg-ink text-paper p-8 lg:p-12 my-12">
+          <p class="font-serif text-[1.45rem] italic leading-relaxed text-white !mb-0">"As we've come to realize, the idea that security starts and ends with the purchase of a prepackaged firewall is simply misguided."</p>
+          <span class="block font-mono text-[0.72rem] text-gold tracking-widest mt-4">— Art Wittmann</span>
+        </div>
+        
+      </article>
+    </div>
+  </div>
+
+  <div class="max-w-[1380px] mx-auto px-6 lg:px-20" id="aboutUs">
+    <div class="py-24 border-t border-ink/10">
+      <div class="reveal opacity-0 translate-y-7 transition-all duration-700 ease-out flex items-baseline gap-4 lg:gap-8 mb-12 lg:mb-16">
+        <h2 class="font-serif text-4xl font-black">Our Writers</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+        <div class="reveal opacity-0 translate-y-7 transition-all duration-700 ease-out">
+          <div class="font-serif text-[1.15rem] font-extrabold mb-1">Aris Dwi Maulana</div>
+          <p class="text-[0.82rem] leading-[1.6] text-[#555]">123250130</p>
+        </div>
+
+        <div class="reveal opacity-0 translate-y-7 transition-all duration-700 ease-out">
+          <div class="font-serif text-[1.15rem] font-extrabold mb-1">Raka Adhi Gunattama</div>
+          <p class="text-[0.82rem] leading-[1.6] text-[#555]">123250092</p>
+        </div>
+
+        <div class="reveal opacity-0 translate-y-7 transition-all duration-700 ease-out">
+          <div class="font-serif text-[1.15rem] font-extrabold mb-1">Rifani Juniarti</div>
+          <p class="text-[0.82rem] leading-[1.6] text-[#555]">123250117</p>
+        </div>
+
+        <div class="reveal opacity-0 translate-y-7 transition-all duration-700 ease-out">
+          <div class="font-serif text-[1.15rem] font-extrabold mb-1">Suan Suman Saimonangan</div>
+          <p class="text-[0.82rem] leading-[1.6] text-[#555]">123250115</p>
+        </div>        
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-[#121212] text-white/70">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[350px_1fr_1fr] gap-12 py-16 lg:py-20 max-w-[1380px] mx-auto px-6 lg:px-20">
+      <div>
+        <a href="#" class="text-white text-xl font-bold font-mono tracking-[0.15em] mb-5 block no-underline">Network<span class="text-crimson">.</span></a>
+        <p class="text-[0.85rem] leading-[1.7] text-white/50 mb-8">
+          Artikel ini disusun untuk memenuhi tugas mata kuliah Jaringan Komputer. Mengkaji fenomena DDoS global dari sudut pandang infrastruktur internet Indonesia.
+        </p>
+      </div>
+      <div>
+        <h4 class="text-white font-serif font-bold mb-6">Academic</h4>
+        <ul class="text-[0.85rem] space-y-3">
+          <li>Informatika</li>
+          <li>Fakultas Teknik Industri</li>
+          <li>UPN "Veteran" Yogyakarta</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="border-t border-white/5 py-8 text-center text-[0.7rem] font-mono tracking-widest uppercase">
+      &copy; 2026 Kelompok 8 • Informatika UPNVYK
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
